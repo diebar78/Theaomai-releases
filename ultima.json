@@ -1,0 +1,8 @@
+{
+ "versione": "1.29.2",
+ "file": "Installa-Theaomai-1.29.2.zip",
+ "dimensione": 26687088,
+ "sha256": "c75110dd9debd66bf6e11ad20648f2a4d6964fbc6e031d65a85e64ec00dcd23c",
+ "pubblicata": "2027-01-02",
+ "novita": "- **Voto medio nella scheda delle persone**: un riquadro per ogni comparto in cui la persona ha lavorato (regia, sceneggiatura, fotografia, musiche, scenografia, montaggio, effetti speciali), con la media dei voti che hai dato a quella voce nei suoi film. Passaci sopra il mouse per leggere i singoli voti.\n- **Interpreti**: la media delle interpretazioni compare per chi è stato protagonista, coprotagonista o caratterista in almeno un film, e conta solo quei film."
+}
